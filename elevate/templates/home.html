@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+{% load static %}{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Elevate - Home</title>
+    <!-- Link to CSS in Django static -->
+    <link rel="stylesheet" href="{% static 'account/style.css' %}">
+</head>
+<body>
+    <div class="home-container">
+        <div class="home-box">
+            <h1>Welcome to Elevate</h1>
+            <p>Learn anytime, anywhere!</p>
+            
+            <!-- Phone number pseudo sign-in -->
+            <form id="signin-form">
+                <input type="tel" id="phone" placeholder="Enter your phone number" required>
+                <button type="submit">Sign In</button>
+            </form>
+
+            <!-- Download button -->
+            <button id="download-btn">⬇️ Download App</button>
+        </div>
+    </div>
+
+    <!-- Link to JS in Django static -->
+    <script src="{% static 'account/script.js' %}"></script>
+</body>
+</html>

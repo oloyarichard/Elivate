@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Elevate Web</title>
+    <link rel="stylesheet" href="{%static 'courses/style.css'%}">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Left Sidebar -->
+        <aside class="sidebar-left">
+            <div class="logo">Elevate</div>
+            <nav>
+                <a href="#">🏠 Home</a>
+                <a href="#">📚 Subjects</a>
+                <a href="#">⭐ Trending</a>
+                <a href="#">👤 Profile</a>
+            </nav>
+        </aside>
+
+        <!-- Main Feed -->
+        <main class="feed">
+            <div class="lesson-card">
+                <video src="https://www.w3schools.com/html/mov_bbb.mp4" controls></video>
+                <div class="lesson-info">
+                    <h3>Physics - Projectile Motion</h3>
+                    <p>Understand the basics of projectile motion in 1 minute!</p>
+                </div>
+
+                <!-- Vertical Action Bar -->
+                <div class="action-bar">
+                    <button class="like">❤️</button>
+                    <button class="comment">💬</button>
+                    <button class="share">🔁</button>
+                    <button class="save">📥</button>
+                    <button class="quiz">🧠</button>
+                </div>
+            </div>
+
+            <!-- Duplicate lesson cards for demo -->
+            <div class="lesson-card">
+                <video src="https://www.w3schools.com/html/movie.mp4" controls></video>
+                <div class="lesson-info">
+                    <h3>Mathematics - Trigonometry</h3>
+                    <p>Quick tips on sine, cosine, and tangent.</p>
+                </div>
+                <div class="action-bar">
+                    <button class="like">❤️</button>
+                    <button class="comment">💬</button>
+                    <button class="share">🔁</button>
+                    <button class="save">📥</button>
+                    <button class="quiz">🧠</button>
+                    </div>
+            </div>
+        </main>
+    </div>
+</body>
+<script src="{% static 'courses/script.js' %}"></script>
+</html>
